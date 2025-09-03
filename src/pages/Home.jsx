@@ -11,7 +11,7 @@ const products = [
     title: "CS Crafting",
     subtitle: "โต๊ะคราฟ/ดิบวก",
     price: 3900,
-    image: "/src/images/1.png",
+    image: "/images/1.png",
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const products = [
     title: "[Casino] CS Sicbo",
     subtitle: "สูง ต่ำ เขย่าๆ",
     price: 3200,
-    image: "/src/images/img01.png",
+    image: "/images/img01.png",
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const products = [
     title: "CS Itemset",
     subtitle: "[All-in-One] แพ็กเดจ, กาชา/กล่องสุ่ม, กล่องเลือก",
     price: 2700,
-    image: "/src/images/img02.png",
+    image: "/images/img02.png",
   },
   {
     id: 4,
@@ -35,7 +35,7 @@ const products = [
     title: "[Casino] CS Baccarat",
     subtitle: "โต๊ะบาคาร่า เจอพาบางจงโกะ",
     price: 2900,
-    image: "/src/images/img03.png",
+    image: "/images/img03.png",
   },
   {
     id: 5,
@@ -43,7 +43,7 @@ const products = [
     title: "CS Music Player",
     subtitle: "เครื่องเสียงและลำโพง",
     price: 2800,
-    image: "/src/images/img06.png",
+    image: "/images/img06.png",
   },
 ];
 
@@ -144,7 +144,7 @@ const Home = () => {
               <SlideIn direction="left">
                 <div className="rounded-2xl overflow-hidden shadow-xl bg-[#2b3039]">
                   <img
-                    src="/src/images/1.png"
+                    src="/images/1.png"
                     alt="Inventory"
                     className="w-full h-[300px] md:h-[340px] object-cover"
                   />
@@ -158,7 +158,7 @@ const Home = () => {
                 <SlideIn direction="right" delay={80}>
                   <div className="rounded-2xl overflow-hidden shadow-xl bg-[#2b3039]">
                     <img
-                      src="/src/images/img06.png"
+                      src="/images/img06.png"
                       alt="Music Player"
                       className="w-full h-[140px] md:h-[160px] object-cover"
                     />
@@ -168,7 +168,7 @@ const Home = () => {
                 <SlideIn direction="right" delay={160}>
                   <div className="rounded-2xl overflow-hidden shadow-xl bg-[#2b3039]">
                     <img
-                      src="/src/images/img02.png"
+                      src="/images/img02.png"
                       alt="Itemset"
                       className="w-full h-[140px] md:h-[160px] object-cover"
                     />
@@ -201,7 +201,7 @@ const Home = () => {
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
                 {/* รูปโปรไฟล์ */}
                 <img
-                  src="/src/images/nameuser.jpg" /* แก้พาธรูปโปรไฟล์ของคุณ */
+                  src="/images/nameuser.jpg" /* แก้พาธรูปโปรไฟล์ของคุณ */
                   alt="CS Developer"
                   className="w-28 h-28 rounded-xl object-cover border-4 border-teal-400/60"
                 />
@@ -270,7 +270,7 @@ const Home = () => {
               <div className="flex items-center gap-3">
                 {/* ถ้ามีโลโก้ให้ใช้ img นี้; ถ้าไม่มีลบ <img> ทิ้งได้ */}
                 <img
-                  src="/src/images/logo.png"
+                  src="/images/logo.png"
                   alt="CS Developer"
                   className="w-10 h-10 rounded-xl object-cover ring-2 ring-teal-400/50"
                 />

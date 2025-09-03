@@ -3,12 +3,12 @@ import { Link } from "react-router-dom"; // << เพิ่ม
 
 /** เปลี่ยน path รูป/ข้อมูลให้เป็นของจริงได้ตามต้องการ */
 const products = [
-  { id: 1, tag: "สคริปต์", title: "CS Crafting", subtitle: "โต๊ะคราฟ/ดิบวก", price: 3900, image: "/src/images/1.png" },
-  { id: 2, tag: "สคริปต์", title: "[Casino] CS Sicbo", subtitle: "สูง ต่ำ เขย่าๆ", price: 3200, image: "/src/images/img01.png" },
-  { id: 3, tag: "สคริปต์", title: "CS Itemset", subtitle: "[All-in-One] แพ็กเดจ, กาชา/กล่องสุ่ม, กล่องเลือก", price: 2700, image: "/src/images/img02.png" },
-  { id: 4, tag: "สคริปต์", title: "[Casino] CS Baccarat", subtitle: "โต๊ะบาคาร่า เจอพาบางจงโกะ", price: 2900, image: "/src/images/img03.png" },
-  { id: 5, tag: "สคริปต์", title: "cS Music Players", subtitle: "เครื่องเสียงและลำโพง", price: 2800, image: "/src/images/img06.png" },
-  { id: 6, tag: "สคริปต์", title: "CS Garage", subtitle: "ระบบโรงรถ กุญแจ ยานพาหนะ", price: 2500, image: "/src/images/garage.png" },
+  { id: 1, tag: "สคริปต์", title: "CS Crafting", subtitle: "โต๊ะคราฟ/ดิบวก", price: 3900, image: "/images/1.png" },
+  { id: 2, tag: "สคริปต์", title: "[Casino] CS Sicbo", subtitle: "สูง ต่ำ เขย่าๆ", price: 3200, image: "/images/img01.png" },
+  { id: 3, tag: "สคริปต์", title: "CS Itemset", subtitle: "[All-in-One] แพ็กเดจ, กาชา/กล่องสุ่ม, กล่องเลือก", price: 2700, image: "/images/img02.png" },
+  { id: 4, tag: "สคริปต์", title: "[Casino] CS Baccarat", subtitle: "โต๊ะบาคาร่า เจอพาบางจงโกะ", price: 2900, image: "/images/img03.png" },
+  { id: 5, tag: "สคริปต์", title: "cS Music Players", subtitle: "เครื่องเสียงและลำโพง", price: 2800, image: "/images/img06.png" },
+  { id: 6, tag: "สคริปต์", title: "CS Garage", subtitle: "ระบบโรงรถ กุญแจ ยานพาหนะ", price: 2500, image: "/images/garage.png" },
 ];
 
 const Script = () => {
